@@ -55,7 +55,7 @@ from shop import Shop, ShopError
 from store import Store
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ADMIN = 8550198013
+ADMIN = 8749565729
 
 
 def read_token():
